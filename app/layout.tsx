@@ -27,7 +27,14 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col bg-[#edf5f2]">
+        <div className="flex-1">{children}</div>
+        <footer className="mt-8 w-full bg-[#4e342e] py-5 backdrop-blur-sm">
+          <div className="mx-auto w-full max-w-[1400px] px-5 text-center text-base font-medium tracking-wide text-[#f8f1e7] md:px-8 md:text-lg">
+            © 2026 Hakodate Sweets
+          </div>
+        </footer>
+      </body>
     </html>
   );
 }
